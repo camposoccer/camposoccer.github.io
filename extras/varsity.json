@@ -1,0 +1,28 @@
+{
+  "_about": "Varsity extras from the team mom's weekly email, merged into docs/varsity.ics by build_feeds.py. Edited each Sunday by the weekly sync. 'events' become their own calendar entries; 'games' add arrival time and kit to the matching official game. Each event 'key' must stay the same week to week so an entry is updated, never duplicated. No home addresses: this feed is public.",
+  "events": [
+    {"key": "practice-2026-12-07", "kind": "practice", "date": "2026-12-07", "start": "15:30", "end": "17:30",
+     "title": "Campo Varsity practice", "location": "Campolindo High School, 300 Moraga Rd, Moraga, CA 94556",
+     "details": "JV/Varsity training. Arrive right after school and meet in the shed.", "source": "Week 5"},
+    {"key": "practice-2026-12-09", "kind": "practice", "date": "2026-12-09", "start": "15:30", "end": "17:30",
+     "title": "Campo Varsity practice", "location": "Campolindo High School, 300 Moraga Rd, Moraga, CA 94556",
+     "details": "Arrive right after school and meet in the shed.", "source": "Week 5"},
+    {"key": "pasta-2026-12-09", "kind": "pasta", "date": "2026-12-09", "start": "18:30", "end": "20:00",
+     "title": "Campo Varsity pasta feed", "location": "Team family home in Moraga (address in the team mom's email)",
+     "details": "Varsity team pasta feed at 6:30 PM (end time estimated). Please sign up to bring something.", "source": "Week 5"},
+    {"key": "practice-2026-12-11", "kind": "practice", "date": "2026-12-11", "start": "15:30", "end": "17:30",
+     "title": "Campo Varsity practice", "location": "Campolindo High School, 300 Moraga Rd, Moraga, CA 94556",
+     "details": "Arrive right after school and meet in the shed.", "source": "Week 5"},
+    {"key": "practice-2026-12-12", "kind": "practice", "date": "2026-12-12", "start": "12:00", "end": "14:00",
+     "title": "Campo Varsity Saturday training", "location": "Campolindo High School, 300 Moraga Rd, Moraga, CA 94556",
+     "details": "JV/Varsity Saturday training: recovery, set pieces, individual work. Location not stated in the email.", "source": "Week 5"}
+  ],
+  "games": [
+    {"date": "2026-12-08", "opponent": "Mt. Diablo", "arrive": "18:00",
+     "kit": "Field players NAVY, keeper BABY BLUE (navy socks)",
+     "notes": "Parents sit on the HOME side of the stands.", "source": "Week 5"},
+    {"date": "2026-12-10", "opponent": "Acalanes", "arrive": "18:15",
+     "kit": "Field players WHITE, keeper NEON (white socks)",
+     "notes": "Weekday away game: carpool required.", "source": "Week 5"}
+  ]
+}
