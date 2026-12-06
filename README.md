@@ -44,21 +44,18 @@ Safeguards:
 
 Run it by hand any time: **Actions → Update soccer calendar feeds → Run workflow**.
 
-## Varsity extras (practices, pasta feeds, arrival times, kits)
+## Varsity game-day notes (arrival time, kit)
 
-`extras/varsity.json` holds what the official site doesn't list, copied each
-Sunday from the team mom's weekly email by Steve's scheduled sync:
+`extras/varsity.json` holds what the official site doesn't list for games:
+arrival time, kit colors and short notes, copied each Sunday from the team mom's
+weekly email by Steve's scheduled sync. Each note is added to the matching
+official game's description (matched by date and opponent) in `varsity.ics`
+only. Game times still come only from the school site.
 
-- `events`: practices, Saturday training and pasta feeds, each with a stable
-  `key` (for example `practice-2026-12-07`), so re-sending the same week updates
-  the entry instead of adding a second one.
-- `games`: arrival time, kit colors and notes, added to the matching official
-  game's description (matched by date and opponent).
-
-These appear in `varsity.ics` only (not `all-levels.ics`), marked
-`X-CAMPO-ROLE:extra`; the independent checker skips them because they are not
-on the school site. The feed is public, so no home addresses go in this file.
-A push that changes `extras/` rebuilds the feeds right away.
+The file can also hold extra `events` (marked `X-CAMPO-ROLE:extra`, skipped by
+the independent checker), but it's kept empty: this repo and feed are public,
+so practices, pasta feeds and home addresses go on a privately shared Google
+calendar instead. A push that changes `extras/` rebuilds the feeds right away.
 
 ## One-time setup
 
