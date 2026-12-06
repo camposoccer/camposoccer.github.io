@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:0bbfeb88bc12363d-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20261119T040000Z
 DTEND:20261119T054500Z
 X-CAMPO-ROLE:game
@@ -28,7 +28,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:ae5a3e73b4bf5529-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20261203T020000Z
 DTEND:20261203T034500Z
 X-CAMPO-ROLE:game
@@ -44,7 +44,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:e894d4df3fa996b8-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20261205T023000Z
 DTEND:20261205T041500Z
 X-CAMPO-ROLE:game
@@ -60,7 +60,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:5f1044332739caa7-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20261209T030000Z
 DTEND:20261209T044500Z
 X-CAMPO-ROLE:game
@@ -69,13 +69,15 @@ X-CAMPO-OPPONENT:Mt. Diablo
 SUMMARY:Campo Varsity Soccer vs Mt. Diablo
 LOCATION:Campolindo High School\, 300 Moraga Rd\, Moraga\, CA 94556
 DESCRIPTION:Campolindo Boys Soccer – Varsity\nHome game\nSite: Campolindo
- \, Moraga\, CA\nOfficial schedule: https://www.campoathletics.com/sport/so
- ccer/boys/?tab=schedule
+ \, Moraga\, CA\nArrive: 6:00 PM\nKit: Field players NAVY\, keeper BABY BLU
+ E (navy socks)\nParents sit on the HOME side of the stands.\nArrival and k
+ it from the team mom's weekly email (Week 5)\nOfficial schedule: https://w
+ ww.campoathletics.com/sport/soccer/boys/?tab=schedule
 CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:aeb34918c8f0520a-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20261211T031500Z
 DTEND:20261211T050000Z
 X-CAMPO-ROLE:game
@@ -85,13 +87,15 @@ SUMMARY:Campo Varsity Soccer @ Acalanes
 LOCATION:Acalanes High School\, 1200 Pleasant Hill Rd\, Lafayette\, CA 9454
  9
 DESCRIPTION:Campolindo Boys Soccer – Varsity\nAway game\nSite: Acalanes\,
-  Lafayette\, CA\nOfficial schedule: https://www.campoathletics.com/sport/s
- occer/boys/?tab=schedule
+  Lafayette\, CA\nArrive: 6:15 PM\nKit: Field players WHITE\, keeper NEON (
+ white socks)\nWeekday away game: carpool required.\nArrival and kit from t
+ he team mom's weekly email (Week 5)\nOfficial schedule: https://www.campoa
+ thletics.com/sport/soccer/boys/?tab=schedule
 CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:e0db8156830bdcf5-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20261216T030000Z
 DTEND:20261216T044500Z
 X-CAMPO-ROLE:game
@@ -106,7 +110,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:2fdb21a7bf3c295d-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20270106T031500Z
 DTEND:20270106T050000Z
 X-CAMPO-ROLE:game
@@ -121,7 +125,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:0c127dec07b423cb-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20270108T031500Z
 DTEND:20270108T050000Z
 X-CAMPO-ROLE:game
@@ -136,7 +140,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:85f89eeefed7abe0-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
@@ -152,7 +156,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:placeholder-85f89eeefed7abe0-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 X-CAMPO-ROLE:placeholder
 X-CAMPO-HOME:A
 X-CAMPO-OPPONENT:Miramonte
@@ -169,7 +173,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:7fa3b0341a240806-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20270113T030000Z
 DTEND:20270113T044500Z
 X-CAMPO-ROLE:game
@@ -185,7 +189,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:c0f74323b5fe8281-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20270115T030000Z
 DTEND:20270115T044500Z
 X-CAMPO-ROLE:game
@@ -200,7 +204,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:229ec58f9c3d41f4-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20270120T030000Z
 DTEND:20270120T044500Z
 X-CAMPO-ROLE:game
@@ -215,7 +219,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:4baeedb87424d453-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20270122T030000Z
 DTEND:20270122T044500Z
 X-CAMPO-ROLE:game
@@ -230,7 +234,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:21fff9297bb79165-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20270127T031500Z
 DTEND:20270127T050000Z
 X-CAMPO-ROLE:game
@@ -245,7 +249,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:2fc61f349fc65030-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20270129T030000Z
 DTEND:20270129T044500Z
 X-CAMPO-ROLE:game
@@ -261,7 +265,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:9c8f4a858dec8c0c-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 TRANSP:TRANSPARENT
@@ -277,7 +281,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:placeholder-9c8f4a858dec8c0c-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 X-CAMPO-ROLE:placeholder
 X-CAMPO-HOME:H
 X-CAMPO-OPPONENT:TBD
@@ -294,7 +298,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:ed0640168a3bcd95-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20270205T030000Z
 DTEND:20270205T044500Z
 X-CAMPO-ROLE:game
@@ -309,7 +313,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:4bd25de593e26dfe-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 TRANSP:TRANSPARENT
@@ -325,7 +329,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:placeholder-4bd25de593e26dfe-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 X-CAMPO-ROLE:placeholder
 X-CAMPO-HOME:H
 X-CAMPO-OPPONENT:TBD
@@ -342,7 +346,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:961031e43535355b-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20270210T030000Z
 DTEND:20270210T044500Z
 X-CAMPO-ROLE:game
@@ -357,7 +361,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:c3f2b3c39ab7b892-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20270212T030000Z
 DTEND:20270212T044500Z
 X-CAMPO-ROLE:game
@@ -372,7 +376,7 @@ CATEGORIES:Soccer
 END:VEVENT
 BEGIN:VEVENT
 UID:2a166cc805f92d7d-varsity@campo-soccer-calendar
-DTSTAMP:20261205T220135Z
+DTSTAMP:20261206T172307Z
 DTSTART:20270214T013000Z
 DTEND:20270214T031500Z
 X-CAMPO-ROLE:game
@@ -383,6 +387,77 @@ LOCATION:Campolindo High School\, 300 Moraga Rd\, Moraga\, CA 94556
 DESCRIPTION:Campolindo Boys Soccer – Varsity\nHome game\nSite: Campolindo
  \, Moraga\, CA\nOfficial schedule: https://www.campoathletics.com/sport/so
  ccer/boys/?tab=schedule
+CATEGORIES:Soccer
+END:VEVENT
+BEGIN:VEVENT
+UID:extra-practice-2026-12-07-varsity@campo-soccer-calendar
+DTSTAMP:20261206T172307Z
+DTSTART:20261207T233000Z
+DTEND:20261208T013000Z
+X-CAMPO-ROLE:extra
+X-CAMPO-KIND:practice
+SUMMARY:Campo Varsity practice
+LOCATION:Campolindo High School\, 300 Moraga Rd\, Moraga\, CA 94556
+DESCRIPTION:3:30 PM–5:30 PM\nJV/Varsity training. Arrive right after scho
+ ol and meet in the shed.\nFrom the team mom's weekly email (Week 5). Times
+  can change\; always confirm with the coach.
+CATEGORIES:Soccer
+END:VEVENT
+BEGIN:VEVENT
+UID:extra-practice-2026-12-09-varsity@campo-soccer-calendar
+DTSTAMP:20261206T172307Z
+DTSTART:20261209T233000Z
+DTEND:20261210T013000Z
+X-CAMPO-ROLE:extra
+X-CAMPO-KIND:practice
+SUMMARY:Campo Varsity practice
+LOCATION:Campolindo High School\, 300 Moraga Rd\, Moraga\, CA 94556
+DESCRIPTION:3:30 PM–5:30 PM\nArrive right after school and meet in the sh
+ ed.\nFrom the team mom's weekly email (Week 5). Times can change\; always 
+ confirm with the coach.
+CATEGORIES:Soccer
+END:VEVENT
+BEGIN:VEVENT
+UID:extra-pasta-2026-12-09-varsity@campo-soccer-calendar
+DTSTAMP:20261206T172307Z
+DTSTART:20261210T023000Z
+DTEND:20261210T040000Z
+X-CAMPO-ROLE:extra
+X-CAMPO-KIND:pasta
+SUMMARY:Campo Varsity pasta feed
+LOCATION:Team family home in Moraga (address in the team mom's email)
+DESCRIPTION:6:30 PM–8:00 PM\nVarsity team pasta feed at 6:30 PM (end time
+  estimated). Please sign up to bring something.\nFrom the team mom's weekl
+ y email (Week 5). Times can change\; always confirm with the coach.
+CATEGORIES:Soccer
+END:VEVENT
+BEGIN:VEVENT
+UID:extra-practice-2026-12-11-varsity@campo-soccer-calendar
+DTSTAMP:20261206T172307Z
+DTSTART:20261211T233000Z
+DTEND:20261212T013000Z
+X-CAMPO-ROLE:extra
+X-CAMPO-KIND:practice
+SUMMARY:Campo Varsity practice
+LOCATION:Campolindo High School\, 300 Moraga Rd\, Moraga\, CA 94556
+DESCRIPTION:3:30 PM–5:30 PM\nArrive right after school and meet in the sh
+ ed.\nFrom the team mom's weekly email (Week 5). Times can change\; always 
+ confirm with the coach.
+CATEGORIES:Soccer
+END:VEVENT
+BEGIN:VEVENT
+UID:extra-practice-2026-12-12-varsity@campo-soccer-calendar
+DTSTAMP:20261206T172307Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+X-CAMPO-ROLE:extra
+X-CAMPO-KIND:practice
+SUMMARY:Campo Varsity Saturday training
+LOCATION:Campolindo High School\, 300 Moraga Rd\, Moraga\, CA 94556
+DESCRIPTION:12:00 PM–2:00 PM\nJV/Varsity Saturday training: recovery\, se
+ t pieces\, individual work. Location not stated in the email.\nFrom the te
+ am mom's weekly email (Week 5). Times can change\; always confirm with the
+  coach.
 CATEGORIES:Soccer
 END:VEVENT
 END:VCALENDAR
