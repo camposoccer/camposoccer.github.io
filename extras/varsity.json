@@ -1,0 +1,22 @@
+{
+  "_about": "Game-day notes from the team mom's weekly email (arrival time, kit colors), added to the matching official varsity game in docs/varsity.ics by build_feeds.py and edited each Sunday by the weekly sync. Matched by date and opponent. This repo and feed are public: practices, pasta feeds and home addresses go on the private shared Google calendar, never here. 'events' is supported but kept empty on purpose.",
+  "events": [],
+  "games": [
+    {
+      "date": "2026-12-08",
+      "opponent": "Mt. Diablo",
+      "arrive": "18:00",
+      "kit": "Field players NAVY, keeper BABY BLUE (navy socks)",
+      "notes": "Parents sit on the HOME side of the stands.",
+      "source": "Week 5"
+    },
+    {
+      "date": "2026-12-10",
+      "opponent": "Acalanes",
+      "arrive": "18:15",
+      "kit": "Field players WHITE, keeper NEON (white socks)",
+      "notes": "Weekday away game: carpool required.",
+      "source": "Week 5"
+    }
+  ]
+}
