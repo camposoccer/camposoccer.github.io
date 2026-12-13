@@ -114,9 +114,9 @@
   "opponent": "Mt. Diablo",
   "facility": "Campolindo",
   "city": "Moraga, CA",
-  "result": "",
+  "result": "L 1 - 3",
   "status": "",
-  "title": "Campo Frosh/Soph Soccer vs Mt. Diablo",
+  "title": "Campo Frosh/Soph Soccer vs Mt. Diablo (L 1 - 3)",
   "location": "Campolindo High School, 300 Moraga Rd, Moraga, CA 94556"
  },
  {
@@ -159,9 +159,9 @@
   "opponent": "Acalanes",
   "facility": "Acalanes",
   "city": "Lafayette, CA",
-  "result": "",
+  "result": "L 0 - 8",
   "status": "",
-  "title": "Campo Frosh/Soph Soccer @ Acalanes",
+  "title": "Campo Frosh/Soph Soccer @ Acalanes (L 0 - 8)",
   "location": "Acalanes High School, 1200 Pleasant Hill Rd, Lafayette, CA 94549"
  },
  {
@@ -174,9 +174,9 @@
   "opponent": "Acalanes",
   "facility": "Acalanes",
   "city": "Lafayette, CA",
-  "result": "",
+  "result": "T 1 - 1",
   "status": "",
-  "title": "Campo JV Soccer @ Acalanes",
+  "title": "Campo JV Soccer @ Acalanes (T 1 - 1)",
   "location": "Acalanes High School, 1200 Pleasant Hill Rd, Lafayette, CA 94549"
  },
  {
@@ -189,25 +189,10 @@
   "opponent": "Acalanes",
   "facility": "Acalanes",
   "city": "Lafayette, CA",
-  "result": "",
+  "result": "L 0 - 1",
   "status": "",
-  "title": "Campo Varsity Soccer @ Acalanes",
+  "title": "Campo Varsity Soccer @ Acalanes (L 0 - 1)",
   "location": "Acalanes High School, 1200 Pleasant Hill Rd, Lafayette, CA 94549"
- },
- {
-  "level": "Frosh/Soph",
-  "slug": "frosh-soph",
-  "label": "Frosh/Soph",
-  "day": "2027-01-05",
-  "start": "16:00",
-  "home": true,
-  "opponent": "Clayton Valley",
-  "facility": "Campolindo",
-  "city": "Moraga, CA",
-  "result": "",
-  "status": "",
-  "title": "Campo Frosh/Soph Soccer vs Clayton Valley",
-  "location": "Campolindo High School, 300 Moraga Rd, Moraga, CA 94556"
  },
  {
   "level": "Junior Varsity",
@@ -289,14 +274,14 @@
   "slug": "frosh-soph",
   "label": "Frosh/Soph",
   "day": "2027-01-09",
-  "start": null,
+  "start": "13:00",
   "home": false,
   "opponent": "Miramonte",
   "facility": "Miramonte",
   "city": "Orinda, CA",
   "result": "",
   "status": "",
-  "title": "Campo Frosh/Soph Soccer @ Miramonte – Time TBD",
+  "title": "Campo Frosh/Soph Soccer @ Miramonte",
   "location": "Miramonte High School, 750 Moraga Way, Orinda, CA 94563"
  },
  {
@@ -304,14 +289,14 @@
   "slug": "jv",
   "label": "JV",
   "day": "2027-01-09",
-  "start": null,
+  "start": "15:00",
   "home": false,
   "opponent": "Miramonte",
   "facility": "Miramonte",
   "city": "Orinda, CA",
   "result": "",
   "status": "",
-  "title": "Campo JV Soccer @ Miramonte – Time TBD",
+  "title": "Campo JV Soccer @ Miramonte",
   "location": "Miramonte High School, 750 Moraga Way, Orinda, CA 94563"
  },
  {
@@ -319,14 +304,14 @@
   "slug": "varsity",
   "label": "Varsity",
   "day": "2027-01-09",
-  "start": null,
+  "start": "17:00",
   "home": false,
   "opponent": "Miramonte",
   "facility": "Miramonte",
   "city": "Orinda, CA",
   "result": "",
   "status": "",
-  "title": "Campo Varsity Soccer @ Miramonte – Time TBD",
+  "title": "Campo Varsity Soccer @ Miramonte",
   "location": "Miramonte High School, 750 Moraga Way, Orinda, CA 94563"
  },
  {
@@ -555,21 +540,6 @@
   "location": "Campolindo High School, 300 Moraga Rd, Moraga, CA 94556"
  },
  {
-  "level": "Frosh/Soph",
-  "slug": "frosh-soph",
-  "label": "Frosh/Soph",
-  "day": "2027-01-28",
-  "start": "16:00",
-  "home": false,
-  "opponent": "Clayton Valley",
-  "facility": "Clayton Valley",
-  "city": "Concord, CA",
-  "result": "",
-  "status": "",
-  "title": "Campo Frosh/Soph Soccer @ Clayton Valley",
-  "location": "Clayton Valley Charter High School, 1101 Alberta Way, Concord, CA 94521"
- },
- {
   "level": "Junior Varsity",
   "slug": "jv",
   "label": "JV",
@@ -690,21 +660,6 @@
   "location": "Campolindo High School, 300 Moraga Rd, Moraga, CA 94556"
  },
  {
-  "level": "Frosh/Soph",
-  "slug": "frosh-soph",
-  "label": "Frosh/Soph",
-  "day": "2027-02-06",
-  "start": null,
-  "home": true,
-  "opponent": "TBD",
-  "facility": "Campolindo",
-  "city": "Moraga, CA",
-  "result": "",
-  "status": "",
-  "title": "Campo Frosh/Soph Soccer vs TBD – Time TBD",
-  "location": "Campolindo High School, 300 Moraga Rd, Moraga, CA 94556"
- },
- {
   "level": "Junior Varsity",
   "slug": "jv",
   "label": "JV",
@@ -732,6 +687,21 @@
   "result": "",
   "status": "",
   "title": "Campo Varsity Soccer vs TBD – Time TBD",
+  "location": "Campolindo High School, 300 Moraga Rd, Moraga, CA 94556"
+ },
+ {
+  "level": "Frosh/Soph",
+  "slug": "frosh-soph",
+  "label": "Frosh/Soph",
+  "day": "2027-02-06",
+  "start": "12:00",
+  "home": true,
+  "opponent": "Benicia",
+  "facility": "Campolindo",
+  "city": "Moraga, CA",
+  "result": "",
+  "status": "",
+  "title": "Campo Frosh/Soph Soccer vs Benicia",
   "location": "Campolindo High School, 300 Moraga Rd, Moraga, CA 94556"
  },
  {
