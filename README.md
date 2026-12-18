@@ -44,6 +44,19 @@ Safeguards:
 
 Run it by hand any time: **Actions → Update soccer calendar feeds → Run workflow**.
 
+## Varsity game-day notes (arrival time, kit)
+
+`extras/varsity.json` holds what the official site doesn't list for games:
+arrival time, kit colors and short notes, copied each Sunday from the team mom's
+weekly email by Steve's scheduled sync. Each note is added to the matching
+official game's description (matched by date and opponent) in `varsity.ics`
+only. Game times still come only from the school site.
+
+The file can also hold extra `events` (marked `X-CAMPO-ROLE:extra`, skipped by
+the independent checker), but it's kept empty: this repo and feed are public,
+so practices, pasta feeds and home addresses go on a privately shared Google
+calendar instead. A push that changes `extras/` rebuilds the feeds right away.
+
 ## One-time setup
 
 1. Create a public GitHub repository and push this folder to it.
