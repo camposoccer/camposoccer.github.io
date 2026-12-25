@@ -169,6 +169,11 @@ def feed_level(path: Path):
         title = str(ev.get("SUMMARY", ""))
         loc = str(ev.get("LOCATION", ""))
         opp, where, role = (str(ev.get(k, "")) for k in ("X-CAMPO-OPPONENT", "X-CAMPO-HOME", "X-CAMPO-ROLE"))
+        if role == "extra":
+            # Practices, pasta feeds etc. from extras/<level>.json: not on the school site, so not compared.
+            if not isinstance(ev.decoded("DTSTART"), datetime) or not title or not ev.decoded("DTEND") > ev.decoded("DTSTART"):
+                problems.append(f"extra event '{title}' needs a title and a timed start before its end")
+            continue
         if not opp or where not in ("H", "A") or role not in ("game", "placeholder"):
             problems.append(f"event without game details: {title}")
             continue

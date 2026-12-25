@@ -80,6 +80,9 @@ CITY_FIXES = {  # typos that appear on the site
     "Danvile": "Danville",
 }
 USER_AGENT = "CampoSoccerCalendar/1.0 (parent-run schedule feed)"
+# Hand-kept extras per level (practices, pasta feeds, arrival times, kits) from
+# the team mom's weekly email. Only levels with a file here get extras.
+EXTRAS_DIR = Path(__file__).resolve().parent / "extras"
 
 
 # --------------------------------------------------------------------------
@@ -305,7 +308,74 @@ def campo_fields(g: Game, role: str) -> list[str]:
     return out
 
 
-def build_ics(games: list[Game], cal_name: str, stamp: str) -> str:
+@dataclass
+class Extras:
+    events: list[dict]
+    games: dict[tuple[str, str], dict]  # (date, normalized opponent) -> arrival/kit notes
+
+
+def opponent_key(name: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", name.lower().replace("mount ", "mt "))
+
+
+def hhmm(value: str) -> time:
+    return datetime.strptime(value, "%H:%M").time()
+
+
+def clock(t: time) -> str:
+    return datetime.combine(date.today(), t).strftime("%-I:%M %p")
+
+
+def load_extras(slug: str) -> tuple[Extras | None, list[str]]:
+    """Read extras/<slug>.json. Returns (extras, problems); a bad file stops the run."""
+    path = EXTRAS_DIR / f"{slug}.json"
+    if not path.exists():
+        return None, []
+    problems: list[str] = []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except ValueError as e:
+        return None, [f"{path.name}: not valid JSON ({e})"]
+    events, keys = [], set()
+    for ev in data.get("events", []):
+        try:
+            day, start, end = date.fromisoformat(ev["date"]), hhmm(ev["start"]), hhmm(ev["end"])
+            if not (ev["key"] and ev["title"] and end > start):
+                raise ValueError("needs key, title and an end after the start")
+            if ev["key"] in keys:
+                raise ValueError("duplicate key")
+        except (KeyError, ValueError) as e:
+            problems.append(f"{path.name}: event {ev.get('key', '?')}: {e}")
+            continue
+        keys.add(ev["key"])
+        events.append({**ev, "_day": day, "_start": start, "_end": end})
+    games = {}
+    for g in data.get("games", []):
+        try:
+            date.fromisoformat(g["date"])
+            if g.get("arrive"):
+                hhmm(g["arrive"])
+            games[(g["date"], opponent_key(g["opponent"]))] = g
+        except (KeyError, ValueError) as e:
+            problems.append(f"{path.name}: game note {g.get('date', '?')} {g.get('opponent', '?')}: {e}")
+    return Extras(events, games), problems
+
+
+def extra_lines(ev: dict, slug: str, stamp: str) -> list[str]:
+    desc = [f"{clock(ev['_start'])}–{clock(ev['_end'])}"]
+    if ev.get("details"):
+        desc.append(ev["details"])
+    desc.append(f"From the team mom's weekly email{' (' + ev['source'] + ')' if ev.get('source') else ''}. "
+                "Times can change; always confirm with the coach.")
+    start, end = (datetime.combine(ev["_day"], t, TZ) for t in (ev["_start"], ev["_end"]))
+    return ["BEGIN:VEVENT", f"UID:extra-{ev['key']}-{slug}@campo-soccer-calendar", f"DTSTAMP:{stamp}",
+            f"DTSTART:{utc_stamp(start)}", f"DTEND:{utc_stamp(end)}", "X-CAMPO-ROLE:extra",
+            f"X-CAMPO-KIND:{ics_escape(ev.get('kind', 'other'))}", f"SUMMARY:{ics_escape(ev['title'])}",
+            *([f"LOCATION:{ics_escape(ev['location'])}"] if ev.get("location") else []),
+            f"DESCRIPTION:{ics_escape(chr(10).join(desc))}", "CATEGORIES:Soccer", "END:VEVENT"]
+
+
+def build_ics(games: list[Game], cal_name: str, stamp: str, extras: Extras | None = None) -> str:
     lines = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
@@ -332,6 +402,15 @@ def build_ics(games: list[Game], cal_name: str, stamp: str) -> str:
             desc.append(f"{g.status} on the school site")
         if g.result:
             desc.append(f"Result: {g.result}")
+        note = extras.games.get((g.day.isoformat(), opponent_key(g.opponent))) if extras else None
+        if note:
+            if note.get("arrive"):
+                desc.append(f"Arrive: {clock(hhmm(note['arrive']))}")
+            if note.get("kit"):
+                desc.append(f"Kit: {note['kit']}")
+            if note.get("notes"):
+                desc.append(note["notes"])
+            desc.append(f"Arrival and kit from the team mom's weekly email{' (' + note['source'] + ')' if note.get('source') else ''}")
         desc.append(f"Official schedule: {SITE}{SPORT_PAGE}")
 
         lines += ["BEGIN:VEVENT", f"UID:{event_uid(g, seen)}", f"DTSTAMP:{stamp}"]
@@ -368,6 +447,9 @@ def build_ics(games: list[Game], cal_name: str, stamp: str) -> str:
                       f"DTSTART:{utc_stamp(start)}", f"DTEND:{utc_stamp(start + PLACEHOLDER_LENGTH)}",
                       f"SUMMARY:{ics_escape(ph_title)}", f"LOCATION:{ics_escape(g.location)}",
                       f"DESCRIPTION:{ics_escape(chr(10).join(ph_desc))}", "CATEGORIES:Soccer", "END:VEVENT"]
+    if extras:
+        for ev in sorted(extras.events, key=lambda e: (e["_day"], e["_start"], e["key"])):
+            lines += extra_lines(ev, games[0].slug if games else "extra", stamp)
     lines.append("END:VCALENDAR")
     return "\r\n".join(fold(l) for l in lines) + "\r\n"
 
@@ -502,6 +584,13 @@ def main() -> int:
         per_level[slug] = games
         print(f"{level}: {len(games)} games")
 
+    extras_by_slug: dict[str, Extras] = {}
+    for slug in per_level:
+        ex, ex_problems = load_extras(slug)
+        problems += ex_problems
+        if ex:
+            extras_by_slug[slug] = ex
+
     if problems:
         report = ["PROBLEM: " + p for p in problems] + ["Nothing was published; the calendars keep their last good version."]
         print("\n".join(report), file=sys.stderr)
@@ -523,7 +612,8 @@ def main() -> int:
     for slug, games in per_level.items():
         label = LEVEL_INFO[next(l for l in LEVEL_INFO if LEVEL_INFO[l][0] == slug)][1]
         season = f"{school_year[:4]}-{school_year[-2:]}"  # e.g. 2026-27
-        if write_if_changed(out / f"{slug}.ics", build_ics(games, f"{season} Campo Boys Soccer – {label}", stamp), ics=True):
+        if write_if_changed(out / f"{slug}.ics", build_ics(games, f"{season} Campo Boys Soccer – {label}", stamp,
+                                                            extras_by_slug.get(slug)), ics=True):
             written.append(f"{slug}.ics")
     if write_if_changed(out / "all-levels.ics", build_ics(all_games, f"{school_year[:4]}-{school_year[-2:]} Campo Boys Soccer – All Levels", stamp), ics=True):
         written.append("all-levels.ics")
@@ -536,6 +626,11 @@ def main() -> int:
     report = ["Updated: " + ", ".join(written)] if written else ["No schedule changes."]
     if written:
         report += changes
+    for slug, ex in extras_by_slug.items():
+        listed = {(g.day.isoformat(), opponent_key(g.opponent)) for g in per_level[slug]}
+        for d, opp in sorted(set(ex.games) - listed):
+            report.append(f"EXTRAS: {slug} arrival/kit note for {opp} on {d} matches no game on the site")
+        report.append(f"Extras in {slug}.ics: {len(ex.events)} events, {len(ex.games)} game notes")
     unknown = sorted({f"{g.opponent} ({g.city or 'city not listed'})" for g in all_games
                       if not g.home and g.location not in OPPONENT_ADDRESSES.values()})
     if unknown:
